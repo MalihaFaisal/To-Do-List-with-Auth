@@ -1,0 +1,30 @@
+.todo-content {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#toDoDivs{
+    width: 500px;
+    height: 650px;
+    border-radius: 10px;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(to bottom left,rgb(245, 160, 181), rgb(248, 255, 155));
+}
+
+
+.todo-card{
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: white;}
+
+
+
+

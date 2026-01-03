@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile">
+                <div class="avatar"></div>
+                <h3 id="name">Name</h3>
+            </div>
+            <nav>
+                <ul>
+                    <!-- <li class="active">📅 My Day</li> -->
+                    <li class="active" id="prioTab">⭐ Priority</li>
+                    <li class="active" id="completed">✅ Completed</li>
+                    <li class="active" id="allTasks">📂 All Tasks</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="todo-content">
+            <header>
+                <h1>Any Heading</h1>
+                <!-- <p>Date and Day</p> -->
+            </header>
+
+            <div class="priorities">
+                <input type="radio" value="Hi" name="priority">High
+            <input type="radio" value="Med" name="priority">Medium
+            <input type="radio" value="lo" name="priority">Low
+            </div>
+
+            <div class="add-task">
+                <input type="text" placeholder="+ Add a task" id="addTaskInp">
+
+                <button id="addTask">add Task</button>
+            </div>
+            
+            </div>
+            <button id="logout">LOG OUT</button>
+        </main>
+
+        <div id="toDoDivs">
+
+    </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="authentication files/authen.js"></script>
+    <script type="module" src="todo.js"></script>
+</body>
+</html>
